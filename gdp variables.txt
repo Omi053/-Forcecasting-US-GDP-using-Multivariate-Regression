@@ -1,0 +1,42 @@
+GDP - ST Louis Fed cite : U.S. Bureau of Economic Analysis, Gross Domestic Product [GDP], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/GDP, December 1, 2023.
+
+President party    -    wikipedia cite: Wikipedia contributors. "Political parties in the United States." Wikipedia, The Free Encyclopedia. Wikipedia, The Free Encyclopedia, 28 Nov. 2023. Web. 1 Dec. 2023.
+shared congress and pres party   - wikipedia cite: Wikipedia contributors. "Divided government in the United States." Wikipedia, The Free Encyclopedia. Wikipedia, The Free Encyclopedia, 13 Mar. 2023. Web. 1 Dec. 2023.
+
+at war or not  -   wikipedia cite: Wikipedia contributors. "List of wars involving the United States." Wikipedia, The Free Encyclopedia. Wikipedia, The Free Encyclopedia, 27 Nov. 2023. Web. 1 Dec. 2023.
+
+importer or exporter of oil    -   eia.gov cite: “U.S. Energy Information Administration - EIA - Independent Statistics and Analysis.” U.S. Energy Facts - Data and Statistics - U.S. Energy Information Administration (EIA), www.eia.gov/energyexplained/us-energy-facts/data-and-statistics.php. Accessed 1 Dec. 2023. 
+
+US wealth - st louis Cite: Board of Governors of the Federal Reserve System (US), All Sectors; U.S. Wealth, Level [BOGZ1FL892090005Q], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/BOGZ1FL892090005Q, December 1, 2023.
+
+total capital expenditures - st louis cite: Board of Governors of the Federal Reserve System (US), All Sectors; Total Capital Expenditures, Transactions [BOGZ1FA895050005Q], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/BOGZ1FA895050005Q, December 1, 2023.
+
+rental vacancy rates - st louis cite: U.S. Census Bureau, Rental Vacancy Rate in the United States [RRVRUSQ156N], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/RRVRUSQ156N, December 1, 2023.
+Oil price    - st Louis cite: Federal Reserve Bank of St. Louis, Spot Crude Oil Price: West Texas Intermediate (WTI) [WTISPLC], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/WTISPLC, December 1, 2023.
+
+Inflation cpi level   -   st louis cite: U.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers: All Items in U.S. City Average [CPIAUCSL], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/CPIAUCSL, December 1, 2023.
+
+labor force part. rate  - st louis cite: U.S. Bureau of Labor Statistics, Labor Force Participation Rate [CIVPART], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/CIVPART, December 1, 2023.
+sp500 value   - macrotrends cite: “S&amp;P 500 Index - 90 Year Historical Chart.” MacroTrends, www.macrotrends.net/2324/sp-500-historical-chart-data. Accessed 1 Dec. 2023. 
+
+feds fund rate - st louis cite:Board of Governors of the Federal Reserve System (US), Federal Funds Effective Rate [FEDFUNDS], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/FEDFUNDS, December 1, 2023.
+
+consumer confidence   - st louis fed cite: University of Michigan, University of Michigan: Consumer Sentiment [UMCSENT], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/UMCSENT, December 1, 2023.
+
+population   -  st louis fed cite: U.S. Bureau of Economic Analysis, Population [B230RC0Q173SBEA], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/B230RC0Q173SBEA, November 30, 2023.
+
+government spending - st louis cite: U.S. Bureau of Economic Analysis, Federal Government: Current Expenditures [FGEXPND], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/FGEXPND, December 1, 2023.
+
+US national debt  -   st louis cite : U.S. Department of the Treasury. Fiscal Service, Federal Debt: Total Public Debt [GFDEBTN], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/GFDEBTN, December 1, 2023.
+
+net exports   -    st louis cite : U.S. Bureau of Economic Analysis, Net Exports of Goods and Services [NETEXP], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/NETEXP, December 1, 2023.
+ 
+foreign investment inflow  -   st louis fed cite : Board of Governors of the Federal Reserve System (US), Rest of the World; Foreign Direct Investment in U.S.; Asset (Current Cost), Transactions [ROWFDIQ027S], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/ROWFDIQ027S, November 30, 2023.
+
+noncylcical unemployment rate   -   st louis fed cite : U.S. Congressional Budget Office, Noncyclical Rate of Unemployment [NROU], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/NROU, December 1, 2023.
+
+military spending   - st louis fed cite : U.S. Bureau of Economic Analysis, Federal Government: National Defense Consumption Expenditures and Gross Investment [FDEFX], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/FDEFX, December 1, 2023.
+
+home ownership rate  - st louis cite: U.S. Census Bureau, Homeownership Rate in the United States [RHORUSQ156N], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/RHORUSQ156N, December 1, 2023.
+
+industrial index - st louis cite : Board of Governors of the Federal Reserve System (US), Industrial Production: Total Index [INDPRO], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/INDPRO, December 1, 2023.
